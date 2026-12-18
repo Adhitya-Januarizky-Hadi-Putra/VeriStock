@@ -120,6 +120,13 @@ def run_pipeline_subprocess(source: Path, horizon: int = 30) -> tuple[bool, str]
 # ---------------------------------------------------------------------------
 # Sidebar Controls
 # ---------------------------------------------------------------------------
+logo_png = PROJECT_ROOT / "assets" / "veristock_logo.png"
+logo_svg = PROJECT_ROOT / "assets" / "veristock_banner.svg"
+if logo_png.exists():
+    st.sidebar.image(str(logo_png), use_container_width=True)
+elif logo_svg.exists():
+    st.sidebar.image(str(logo_svg), use_container_width=True)
+
 st.sidebar.markdown("## VeriStock Control Center")
 uploaded = st.sidebar.file_uploader("Upload Restaurant POS Dataset (CSV)", type=["csv"])
 

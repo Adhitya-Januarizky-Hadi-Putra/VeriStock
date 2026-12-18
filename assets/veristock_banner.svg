@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b3035"/>
+      <stop offset="100%" stop-color="#06171b"/>
+    </linearGradient>
+    <linearGradient id="hexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="412" height="102" rx="18" fill="url(#bgGrad)" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Hexagon Blockchain Block -->
+  <polygon points="55,20 83,36 83,68 55,84 27,68 27,36" fill="none" stroke="url(#hexGrad)" stroke-width="3.5" stroke-linejoin="round"/>
+  <polyline points="27,36 55,52 83,36" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="2"/>
+  <line x1="55" y1="52" x2="55" y2="84" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- Forecasting Trend + Check Accent -->
+  <polyline points="35,63 47,53 56,59 73,41" fill="none" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="73" cy="41" r="3.8" fill="#fbbf24"/>
+  <!-- Wordmark -->
+  <text x="106" y="57" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#e8fffb" letter-spacing="-0.5">Veri<tspan fill="#2dd4bf">Stock</tspan></text>
+  <text x="108" y="80" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#99f6e4" letter-spacing="1.1">DECISION-AWARE BLOCKCHAIN SCM</text>
+</svg>

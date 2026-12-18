@@ -390,7 +390,7 @@ def build_revised_manuscript(art: dict, figs: dict[str, Path]) -> Path:
     )
     _add_para(
         doc,
-        "Adhitya Januarizky Hadi Putra\nMaster's Program in Informatics, Faculty of Information Technology\nEmail: adhitya.januarizky93@gmail.com",
+        "Adhitya Januarizky Hadi Putra\nMaster's Program in Informatics, Faculty of Information Technology\nEmail: adhitya.januarizky93@gmail.com | Code & Artifacts: https://github.com/Adhitya-Januarizky-Hadi-Putra/VeriStock",
         size=10.0, align=WD_ALIGN_PARAGRAPH.CENTER, space_after=10.0,
     )
 
@@ -748,10 +748,10 @@ def build_revised_manuscript(art: dict, figs: dict[str, Path]) -> Path:
     )
 
     # ACKNOWLEDGEMENT
-    _add_heading(doc, "ACKNOWLEDGEMENT", level=1)
+    _add_heading(doc, "ACKNOWLEDGEMENT & CODE AVAILABILITY", level=1)
     _add_para(
         doc,
-        "The author expresses sincere gratitude to the academic supervisors, anonymous journal reviewers for their constructive methodological feedback, and operational collaborators who contributed to refining the VeriStock framework.",
+        "The author expresses sincere gratitude to the academic supervisors, anonymous journal reviewers for their constructive methodological feedback, and operational collaborators who contributed to refining the VeriStock framework. The complete source code, Solidity smart contract (DecisionLogger.sol), experimental scripts, automated test suite, and benchmark outputs are publicly available for full scientific replication at: https://github.com/Adhitya-Januarizky-Hadi-Putra/VeriStock.",
         first_indent=0.75,
     )
 
