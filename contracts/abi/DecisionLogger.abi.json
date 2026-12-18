@@ -1,0 +1,125 @@
+[
+  {
+    "inputs": [],
+    "stateMutability": "nonpayable",
+    "type": "constructor"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {"indexed": true, "internalType": "uint256", "name": "recordIndex", "type": "uint256"},
+      {"indexed": false, "internalType": "string", "name": "predictionId", "type": "string"},
+      {"indexed": false, "internalType": "string", "name": "ingredientId", "type": "string"},
+      {"indexed": false, "internalType": "string", "name": "decisionStatus", "type": "string"},
+      {"indexed": false, "internalType": "uint256", "name": "recommendedOrderScaled", "type": "uint256"},
+      {"indexed": true, "internalType": "bytes32", "name": "dataHash", "type": "bytes32"},
+      {"indexed": false, "internalType": "bytes32", "name": "previousRecordHash", "type": "bytes32"},
+      {"indexed": true, "internalType": "address", "name": "recordedBy", "type": "address"},
+      {"indexed": false, "internalType": "uint256", "name": "timestamp", "type": "uint256"}
+    ],
+    "name": "DecisionRecorded",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {"indexed": true, "internalType": "address", "name": "account", "type": "address"},
+      {"indexed": false, "internalType": "bool", "name": "authorized", "type": "bool"}
+    ],
+    "name": "LoggerAuthorizationUpdated",
+    "type": "event"
+  },
+  {
+    "inputs": [{"internalType": "address", "name": "", "type": "address"}],
+    "name": "authorizedLoggers",
+    "outputs": [{"internalType": "bool", "name": "", "type": "bool"}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{"internalType": "uint256", "name": "", "type": "uint256"}],
+    "name": "decisions",
+    "outputs": [
+      {"internalType": "string", "name": "predictionId", "type": "string"},
+      {"internalType": "string", "name": "ingredientId", "type": "string"},
+      {"internalType": "uint256", "name": "predictedDemandScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "availableStockScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "safetyStockScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "reorderPointScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "recommendedOrderScaled", "type": "uint256"},
+      {"internalType": "uint16", "name": "leadTimeDays", "type": "uint16"},
+      {"internalType": "uint16", "name": "shelfLifeDays", "type": "uint16"},
+      {"internalType": "uint256", "name": "moqScaled", "type": "uint256"},
+      {"internalType": "string", "name": "decisionStatus", "type": "string"},
+      {"internalType": "string", "name": "modelVersion", "type": "string"},
+      {"internalType": "bytes32", "name": "dataHash", "type": "bytes32"},
+      {"internalType": "bytes32", "name": "previousRecordHash", "type": "bytes32"},
+      {"internalType": "address", "name": "recordedBy", "type": "address"},
+      {"internalType": "uint256", "name": "timestamp", "type": "uint256"}
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "getDecisionCount",
+    "outputs": [{"internalType": "uint256", "name": "", "type": "uint256"}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "owner",
+    "outputs": [{"internalType": "address", "name": "", "type": "address"}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"internalType": "string", "name": "predictionId", "type": "string"},
+      {"internalType": "string", "name": "ingredientId", "type": "string"},
+      {"internalType": "uint256", "name": "predictedDemandScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "availableStockScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "safetyStockScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "reorderPointScaled", "type": "uint256"},
+      {"internalType": "uint256", "name": "recommendedOrderScaled", "type": "uint256"},
+      {"internalType": "uint16", "name": "leadTimeDays", "type": "uint16"},
+      {"internalType": "uint16", "name": "shelfLifeDays", "type": "uint16"},
+      {"internalType": "uint256", "name": "moqScaled", "type": "uint256"},
+      {"internalType": "string", "name": "decisionStatus", "type": "string"},
+      {"internalType": "string", "name": "modelVersion", "type": "string"},
+      {"internalType": "bytes32", "name": "dataHash", "type": "bytes32"}
+    ],
+    "name": "recordDecision",
+    "outputs": [{"internalType": "uint256", "name": "recordIndex", "type": "uint256"}],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [{"internalType": "bytes32", "name": "", "type": "bytes32"}],
+    "name": "recordedHashes",
+    "outputs": [{"internalType": "bool", "name": "", "type": "bool"}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"internalType": "address", "name": "account", "type": "address"},
+      {"internalType": "bool", "name": "authorized", "type": "bool"}
+    ],
+    "name": "setAuthorizedLogger",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"internalType": "uint256", "name": "index", "type": "uint256"},
+      {"internalType": "bytes32", "name": "expectedHash", "type": "bytes32"}
+    ],
+    "name": "verifyRecordHash",
+    "outputs": [{"internalType": "bool", "name": "", "type": "bool"}],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]

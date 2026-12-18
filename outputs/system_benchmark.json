@@ -1,0 +1,33 @@
+{
+  "run_id": "RUN-20261218T093125Z",
+  "generated_at_utc": "2026-12-18T09:31:25.407903+00:00",
+  "preprocessing_ms": 59.36,
+  "forecasting_full_backtest_ms": 60730.52,
+  "model_avg_fold_latency_ms": {
+    "EventAwareLSTM": 15209.92,
+    "EventAwareHGBR": 3040.69,
+    "SARIMA": 413.2,
+    "MovingAverage28": 12.94,
+    "SeasonalNaive7": 17.82
+  },
+  "decision_engine_and_replay_ms": 659.13,
+  "ledger_performance": {
+    "blocks_written": 56,
+    "ledger_build_ms": 5.406,
+    "avg_ms_per_block": 0.0965,
+    "local_throughput_tps": 10359.2,
+    "ledger_verify_ms": 1.622,
+    "verified": true
+  },
+  "tamper_detection_test": {
+    "tampered_block_index": 0,
+    "detected": true,
+    "detection_reason": "Payload hash mismatch at block 0 (data tampered)."
+  },
+  "evm_sync": {
+    "status": "disabled",
+    "message": "EVM sync disabled (local hash-chain active)."
+  },
+  "operational_non_training_cycle_ms": 725.52,
+  "end_to_end_pipeline_ms": 61527.71
+}

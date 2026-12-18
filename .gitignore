@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+.env.aws
+
+# Runtime uploads & temporary files
+uploads/
+tmp/
+*.tmp
+~$*.docx
+*.inspect.ndjson
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

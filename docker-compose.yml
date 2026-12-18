@@ -1,0 +1,11 @@
+services:
+  veristock:
+    build: .
+    container_name: veristock-app
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./outputs:/app/outputs
+    restart: unless-stopped

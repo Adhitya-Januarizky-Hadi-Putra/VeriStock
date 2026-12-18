@@ -1,0 +1,72 @@
+{
+  "app": "VeriStock",
+  "version": "2.0.0",
+  "run_id": "RUN-20261218T093125Z",
+  "generated_at_utc": "2026-12-18T09:31:25.407903+00:00",
+  "input_file": "restaurant_sales_data.csv",
+  "dataset_sha256": "9f4548eda4ba21d931a90278378f73223fd6f802d358aa627ceab30203027f9f",
+  "dataset_profile": {
+    "raw_rows": 10000,
+    "duplicate_rows": 0,
+    "missing_required_cells": 0,
+    "restaurants": 50,
+    "menu_items": 14,
+    "unique_ingredients": 56,
+    "date_start": "2024-01-01",
+    "date_end": "2025-01-01",
+    "unique_days": 367,
+    "panel_rows": 5138,
+    "zero_demand_panel_pct": 20.51,
+    "daily_total_mean": 7792.93,
+    "daily_total_std": 2572.53,
+    "menu_daily_mean": 556.64,
+    "menu_daily_std": 724.11
+  },
+  "config": {
+    "horizon_days": 30,
+    "rolling_folds": 3,
+    "random_seed": 42,
+    "lstm": {
+      "lookback_days": 28,
+      "hidden_size": 64,
+      "num_layers": 2,
+      "dropout": 0.2,
+      "embedding_dim": 8,
+      "learning_rate": 0.002,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "max_epochs": 55,
+      "early_stopping_patience": 8,
+      "validation_ratio": 0.2,
+      "grad_clip_norm": 1.0,
+      "random_seed": 42
+    },
+    "hgbr": {
+      "max_iter": 220,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "l2_regularization": 0.2,
+      "random_seed": 42
+    },
+    "inventory": {
+      "service_level_z": 1.65,
+      "default_lead_time_days": 2.0,
+      "lead_time_std_days": 0.5,
+      "enforce_shelf_life_cap": true,
+      "enforce_moq": true,
+      "holding_cost_per_unit": 0.15,
+      "spoilage_cost_per_unit": 1.0,
+      "stockout_cost_per_unit": 2.2
+    }
+  },
+  "horizon_days_used": 30,
+  "pytorch_available": true,
+  "best_model": "EventAwareHGBR",
+  "best_rmse": 471.1323,
+  "restock_count": 39,
+  "no_restock_count": 17,
+  "capped_perishable_count": 16,
+  "ledger_blocks": 56,
+  "ledger_merkle_root": "d5b353111805282c8b7fadb671bb4eb7eb8ff4a404f1d60254e805587e6d1716",
+  "ledger_sha256": "c8ea5bdfea98624666e0c631e61db1c90c85843a65375a576d44f01f69da250a"
+}

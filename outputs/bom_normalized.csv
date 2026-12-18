@@ -1,0 +1,69 @@
+menu_item_name,ingredient,bom_ratio,unit_cost_est,bom_source,perishability_tier,shelf_life_days,moq_units,lead_time_days,lead_time_std_days
+Laksa,rice noodles,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Laksa,fish broth,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Laksa,tamarind,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Laksa,shrimp paste,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Laksa,cucumber,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Laksa,mint,0.166667,0.75,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Spaghetti Carbonara,spaghetti,0.2,1.8,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Spaghetti Carbonara,egg,0.2,1.8,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Spaghetti Carbonara,cheese,0.2,1.8,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Spaghetti Carbonara,beef bacon,0.2,1.8,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Spaghetti Carbonara,black pepper,0.2,1.8,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Beef Rendang,beef,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Beef Rendang,coconut milk,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Beef Rendang,galangal,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Beef Rendang,lemongrass,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Beef Rendang,spice,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Beef Rendang,chili,0.166667,1.5,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Roti Canai,flour,0.2,0.16,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Roti Canai,ghee,0.2,0.16,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Roti Canai,egg,0.2,0.16,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Roti Canai,water,0.2,0.16,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Roti Canai,curry,0.2,0.16,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Cendol,rice flour jelly,0.25,0.5,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Cendol,coconut milk,0.25,0.5,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Cendol,palm sugar,0.25,0.5,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Cendol,red bean,0.25,0.5,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Char Kway Teow,flat rice noodles,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Char Kway Teow,prawn,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Char Kway Teow,cockle,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Char Kway Teow,bean sprout,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Char Kway Teow,chive,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Char Kway Teow,soy sauce,0.166667,0.8333,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Tandoori Chicken,chicken,0.2,1.4,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Tandoori Chicken,yogurt,0.2,1.4,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Tandoori Chicken,tandoori masala,0.2,1.4,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Tandoori Chicken,ginger,0.2,1.4,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Tandoori Chicken,garlic,0.2,1.4,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Kaya Toast Set,white bread,0.25,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Kaya Toast Set,kaya,0.25,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Kaya Toast Set,butter,0.25,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Kaya Toast Set,egg,0.25,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Chicken Chop,chicken thigh,0.25,2.0,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Chicken Chop,black pepper sauce,0.25,2.0,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Chicken Chop,potato fries,0.25,2.0,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Chicken Chop,coleslaw,0.25,2.0,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Chicken Rice,chicken,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Highly Perishable (Protein/Seafood),3,150.0,2.0,0.5
+Chicken Rice,rice,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Chicken Rice,ginger,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Chicken Rice,garlic,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Chicken Rice,chili sauce,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Chicken Rice,cucumber,0.166667,0.6667,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Teh Tarik,black tea,0.333333,0.3,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Teh Tarik,condensed milk,0.333333,0.3,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Teh Tarik,evaporated milk,0.333333,0.3,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Iced Lemon Tea,black tea,0.333333,0.4,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Iced Lemon Tea,lemon,0.333333,0.4,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Iced Lemon Tea,sugar syrup,0.333333,0.4,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Nasi Lemak,rice,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Nasi Lemak,coconut milk,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Nasi Lemak,sambal,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Chilled / Ambient Pantry,14,250.0,3.0,0.6
+Nasi Lemak,anchovy,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Nasi Lemak,egg,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Nasi Lemak,peanut,0.166667,0.4167,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7
+Mushroom Soup,mushroom,0.2,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Mushroom Soup,cream,0.2,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Perishable (Dairy/Eggs/Fresh Prep),5,200.0,2.0,0.4
+Mushroom Soup,onion,0.2,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Mushroom Soup,garlic,0.2,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Semi-Perishable (Produce/Bakery),6,120.0,1.5,0.4
+Mushroom Soup,vegetable broth,0.2,0.7,NORMALIZED_EQUAL_SHARE_TAGS,Dry / Long-Shelf Goods,90,300.0,4.0,0.7

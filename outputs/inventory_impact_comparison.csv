@@ -1,0 +1,6 @@
+model,total_actual_demand,fill_rate_pct,stockout_units,stockout_rate_pct,spoilage_waste_units,spoilage_rate_pct,avg_daily_inventory,orders_placed,composite_cost_index,waste_reduction_vs_ma_pct,stockout_reduction_vs_ma_pct,cost_reduction_vs_ma_pct
+EventAwareHGBR,257646.01,98.65,3468.88,1.35,12018.87,4.66,27661.3,639,23799.6,10.72,54.59,29.6
+EventAwareLSTM,257646.01,97.96,5257.48,2.04,13990.45,5.43,26093.48,654,29470.92,-3.92,31.18,12.83
+MovingAverage28,257646.01,97.03,7639.81,2.97,13462.18,5.23,23586.43,699,33807.73,0.0,0.0,0.0
+SARIMA,257646.01,96.93,7912.29,3.07,14662.1,5.69,24593.62,642,35758.18,-8.91,-3.57,-5.77
+SeasonalNaive7,257646.01,92.67,18883.52,7.33,25799.47,10.01,24785.55,639,71061.04,-91.64,-147.17,-110.19

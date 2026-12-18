@@ -1,0 +1,16 @@
+metric,value
+raw_rows,10000
+duplicate_rows,0
+missing_required_cells,0
+restaurants,50
+menu_items,14
+unique_ingredients,56
+date_start,2024-01-01
+date_end,2025-01-01
+unique_days,367
+panel_rows,5138
+zero_demand_panel_pct,20.51
+daily_total_mean,7792.93
+daily_total_std,2572.53
+menu_daily_mean,556.64
+menu_daily_std,724.11
